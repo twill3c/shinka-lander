@@ -4,6 +4,7 @@ import { useState } from "react";
 import { CostCurve } from "@/components/CostCurve";
 import { SkyCanvas } from "@/components/SkyCanvas";
 import { isSoft } from "@/core/physics";
+import { FOOTER_LINKS } from "@/lib/links";
 import { useEvolution } from "@/lib/useEvolution";
 
 export default function Home() {
@@ -27,6 +28,18 @@ export default function Home() {
         onMutationChange={setMutationRate}
         onReseed={() => setSeed((s) => s + 1)}
       />
+
+      <footer className="footer">
+        {FOOTER_LINKS.map((l, i) => (
+          <span key={l.href}>
+            {i > 0 && " ・ "}
+            <a href={l.href} target="_blank" rel="noreferrer">
+              {l.label}
+            </a>
+            {l.label === "MIT License" && " © 2026 坂田哲朗"}
+          </span>
+        ))}
+      </footer>
     </main>
   );
 }
