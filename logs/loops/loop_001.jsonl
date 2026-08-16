@@ -9,3 +9,5 @@
 {"v": "1.2", "ts": "2026-08-17T07:09:03+09:00", "project": "shinka-lander", "loop_id": "loop_001", "event": "test_run", "data": {"command": "npm run verify (vitest --coverage)", "passed": 14, "failed": 0}}
 {"v": "1.2", "ts": "2026-08-17T07:09:16+09:00", "project": "shinka-lander", "loop_id": "loop_001", "event": "stage_end", "data": {"stage": 5, "stage_name": "検証", "result": "pass"}}
 {"v": "1.2", "ts": "2026-08-17T07:09:16+09:00", "project": "shinka-lander", "loop_id": "loop_001", "event": "stage_end", "data": {"stage": 6, "stage_name": "文書同期", "result": "pass"}}
+{"v": "1.2", "ts": "2026-08-17T07:09:17+09:00", "project": "shinka-lander", "loop_id": "loop_001", "event": "commit", "data": {"sha": "5563057", "kind": "feat"}}
+{"v": "1.2", "ts": "2026-08-17T07:09:17+09:00", "project": "shinka-lander", "loop_id": "loop_001", "event": "loop_end", "data": {"outcome": "success", "failure_count": 1, "summary": "進化コア完成。数理ゲート全合格。失敗 1 件(TOOL-ENV: as const literal 型・S3 自己修正)"}}

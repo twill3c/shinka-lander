@@ -355,3 +355,20 @@ input[type="range"] {
   color: var(--fg-secondary);
   font-variant-numeric: tabular-nums;
 }
+
+.beststats {
+  display: grid;
+  gap: 10px;
+}
+
+.badge-soft {
+  color: #2ea86b;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 16px;
+}
